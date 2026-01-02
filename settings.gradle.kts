@@ -1,1 +1,1 @@
-rootProject.name = "Galmulinu"
+rootProject.name = "Galmurium"

@@ -3,7 +3,7 @@ plugins {
     id("application")
 }
 
-group = "lo.ja2pyc.galmulinu"
+group = "lo.ja2pyc.galmurium"
 version = "1.0-SNAPSHOT"
 
 repositories {
@@ -28,7 +28,7 @@ dependencies {
     // JavaFX
     implementation("org.openjfx:javafx-controls:$javafxVersion:$platform")
     implementation("org.openjfx:javafx-fxml:$javafxVersion:$platform")
-    implementation("org.openjfx:javafx-graphics:$javafxVersion:win")
+    implementation("org.openjfx:javafx-graphics:$javafxVersion:$platform")
     // implementation("org.openjfx:javafx-controls:21")
     // implementation("org.openjfx:javafx-fxml:21")
 
